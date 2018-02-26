@@ -1,16 +1,16 @@
 #Select your team 
 
-[Here](https://github.com/miguelriemoliveira/rwsua2017_moliveira/wiki/Teams)
+[Here](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Teams)
 
 # Introduction
 
-Instructions for the Ros Workshop 2017.
+Instructions for the **ROS** **Workshop**.
 Miguel Oliveira, Vitor Santos.
-March 2017.
+March 2018.
 
 In this workshop each participant will develop his own software module. Each module represents a player which will play a game according to the code written by the participant. 
 
-The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rwsua2017_moliveira/wiki/Game-description) for a description of the game 
+The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Game-description) for a description of the game 
 
 # What we will learn to use from ROS
 
@@ -29,13 +29,13 @@ systems
 
 # Prerequisites
 
-You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rwsua2017_moliveira/wiki/Prerequisites) completed.
+You must first make sure you have all the [prerequisites](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Prerequisites) completed.
 
 # Create a folder for the workshop
 
 In you catkin workspace, create a folder which will contain all the code for the workshop
 
-    mkdir ~/catkin_ws/src/rwsua2017
+    mkdir ~/catkin_ws/src/rws2018
 
 # Create a git hub repository and clone
 Go to
@@ -44,10 +44,10 @@ Go to
 
 and sign in (register if you have not before). Create your first repository, naming of the repository should be: 
 
-    rws2016_rwsua2017_<f><lastname>
+    rws2018_<f><lastname>
 
 if you are called **f**irstname **lastname**. 
-In my case, Miguel Oliveira, I created the repository rwsua2017_moliveira.
+In my case, Miguel Oliveira, I created the repository rws2018_moliveira.
 
 Now you can clone the repo (check in your github page the url of your repo)
    
