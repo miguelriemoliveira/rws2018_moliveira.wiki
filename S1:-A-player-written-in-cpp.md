@@ -244,14 +244,6 @@ int main()
 A class team should contain a list of players.
 
 ```cpp
-#ifndef _TEAM_H_
-#define _TEAM_H_
-
-/* _________________________________
-   |                                 |
-   |           INCLUDES              |
-   |_________________________________| */
-
 //System includes
 #include <iostream>
 #include <vector>
@@ -259,34 +251,28 @@ A class team should contain a list of players.
 //Boost includes
 #include <boost/shared_ptr.hpp>
 
-//ROS includes
-#include <ros/ros.h>
-#include <tf/transform_listener.h>
-#include <tf/transform_broadcaster.h>
-
-
-/* _________________________________
-   |                                 |
-   |              CODE               |
-   |_________________________________| */
-
 using namespace std;
-using namespace boost;
-using namespace ros;
 
 /**
  * @brief The namespace of this lib
  */
-namespace rwsfi2016_libs
+namespace rws2018_moliveira
 {
 
-  /**
-   * @brief Contains a list of all the players on a team
+class Player **//hidden for better visualization**
+
+//Class myPlayer extends class Player
+class myPlayer: public Player **//hidden for better visualization**
+
+
+/**
+* @brief Contains a description of a team
    */
   class Team
   {
     public: 
-      /**
+      
+       /**
        * @brief Constructor
        * @param team_name the team name
        */
@@ -294,20 +280,6 @@ namespace rwsfi2016_libs
       {
         name = team_name; 
 
-        vector<string> list_of_players;
-        NodeHandle node;
-        node.getParam(name, list_of_players);
-
-        if (!list_of_players.size())
-        {
-          ROS_ERROR("Could not get %s team parameters. Make sure rosparams red, green and blue are set. For example:\nrosparam set red [\"red_player1\",\"red_player2\"]", name.c_str());
-          shutdown();
-        }
-
-        for (size_t i=0; i < list_of_players.size(); ++i)
-        {
-          players.push_back(list_of_players[i]);
-        }
       }
 
       /**
@@ -315,10 +287,7 @@ namespace rwsfi2016_libs
        */
       void printTeamInfo(void)
       {
-        cout << "Team " << name << " has the following players:" << endl;
-
-        for (size_t i=0; i < players.size(); ++i)
-          cout << players[i] << endl;
+        //Write code here ...
       }
 
       /**
@@ -328,10 +297,7 @@ namespace rwsfi2016_libs
        */
       bool playerBelongsToTeam(string player_name)
       {
-        if(find(players.begin(), players.end(), player_name) != players.end())
-          return true;
-        else
-          return false;
+        //write code here ...
       }
 
       /**
@@ -340,80 +306,21 @@ namespace rwsfi2016_libs
       string name;
 
       /**
-       * @brief A list of the team's players
+       * @brief A list of the team's player names
        */
       vector<string> players;
 
-
   };//end of class Team
-};//end of namespace rwsfi_libs
-
-#endif
-
-```
-
-
-```cpp
-
-#include <iostream>
-#include <vector>
-#include <boost/shared_ptr.hpp>
-
-using namespace std;                                                                                    
-
-namespace rws_moliveira
-{
-
-class Player **//hidden for better visualization**
-
-//Class myPlayer extends class Player
-class myPlayer: public Player **//hidden for better visualization**
-
-class Team
-{
-    public: 
-
-    //Team constructor
-    Team(string team, vector<string>& player_names)
-    {
-       name = team; 
-
-       //Cycle all player names, and create a class player for each
-       for (size_t i=0; i < player_names.size(); ++i)
-       {
-           //Why? Copy constructable ...
-           boost::shared_ptr<Player> p(new Player(player_names[i]));
-           p->setTeamName(name);
-           players.push_back(p);
-       }
-    
-    }
-
-    void printTeamInfo(void)
-    {
-        cout << "Team " << name << " has the following players:" << endl;
-
-        for (size_t i=0; i < players.size(); ++i)
-            cout << players[i]->name << endl;
-    }
-    
-    string name;
-    vector<boost::shared_ptr<Player> > players;
-};  
-
 } //end of namespace rws_moliveira
 
 int main()
 {
-    //Creating an list of names
-    vector<string> player_names;
-    player_names.push_back("moliveira");
-    player_names.push_back("vsantos");
-    player_names.push_back("pdias");
-
     //Creating an instance of class Team
-    rws_moliveira::Team team("green", player_names);
-    team.printTeamInfo();
+    rws_moliveira::Team team("green");
+
+    team.players.push_back("moliveira");
+    team.players.push_back("vsantos");
+      
+    //team.printTeamInfo();
 } 
-    
 ```
