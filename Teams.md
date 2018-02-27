@@ -16,7 +16,7 @@ Name | Player name(*) | Github repository
 
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
-if you are called **f**irstname **lastname**, your player name should be **flastname**. 
+if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
 
 
 
