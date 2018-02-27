@@ -1,10 +1,9 @@
-#Team Red
+# Team Red
 
-Miguel Oliveira
+Name | Player name | github repo
+-------- | ---------| --------
+Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rwsua2017_moliveira
 
-player_moliveira
-
-https://github.com/miguelriemoliveira/rwsua2017_moliveira
 
 Bruno Vieira
 
