@@ -2,7 +2,7 @@
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
-Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2018_moliveira
+Miguel Oliveira | moliveira | https://github.com/miguelriemoliveira/rws2018_moliveira
 
 # Team Green
 
