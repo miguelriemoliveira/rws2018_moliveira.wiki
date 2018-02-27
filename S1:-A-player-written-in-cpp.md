@@ -5,6 +5,7 @@ We will do a very brief introduction to cpp, with the goal of allowing you to un
 However, a deep study of cpp is out of the scope of this workshop. You can check several cpp courses online, e.g.:
 
 [http://www.cplusplus.com/doc/tutorial/](http://www.cplusplus.com/doc/tutorial/)
+
 [https://class.coursera.org/cplusplus4c-002/lecture](https://class.coursera.org/cplusplus4c-002/lecture)
 
 We will use c++ functionalities to create code for our game. Later on we will plug in the ROS stuff to this code skeleton.
