@@ -1,6 +1,3 @@
-#Select your team 
-
-[Here](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Teams)
 
 # Introduction
 
@@ -11,6 +8,8 @@ March 2018.
 In this workshop each participant will develop his own software module. Each module represents a player which will play a game according to the code written by the participant. 
 
 The game is called **Team Hunt**. Check [here](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Game-description) for a description of the game 
+
+Don't forget to **select your team** [Here](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Teams)
 
 # What we will learn to use from ROS
 
