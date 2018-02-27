@@ -219,20 +219,20 @@ In the following code, we created our own namespace. In addition, we are using a
 
 using namespace std;                                                                                    
 
-namespace rwsua2017_moliveira
+namespace rws_moliveira
 {
 
-class Player /*hidden for better visualization*/
+class Player **//hidden for better visualization**
 
 //Class myPlayer extends class Player
-class myPlayer: public Player /*hidden for better visualization*/
+class myPlayer: public Player **//hidden for better visualization**
 
-} //end of namespace rwsua2017_moliveira
+} //end of namespace rws_moliveira
                                                                                                         
 int main()
 {
     //Creating an instance of class Player
-    rwsua2017_moliveira::myPlayer my_player("moliveira","green");
+    rws_moliveira::myPlayer my_player("moliveira","green");
     cout << "my_player.name is " << my_player.name << endl;
     cout << "team is " << my_player.getTeamName() << endl;                                              
 }
@@ -250,13 +250,13 @@ A class team should contain a list of players.
 
 using namespace std;                                                                                    
 
-namespace rwsua2017_moliveira
+namespace rws_moliveira
 {
 
-class Player /*hidden for better visualization*/
+class Player **//hidden for better visualization**
 
 //Class myPlayer extends class Player
-class myPlayer: public Player /*hidden for better visualization*/
+class myPlayer: public Player **//hidden for better visualization**
 
 class Team
 {
@@ -290,17 +290,18 @@ class Team
     vector<boost::shared_ptr<Player> > players;
 };  
 
-} //end of namespace rwsua2017_moliveira
+} //end of namespace rws_moliveira
 
 int main()
 {
-    //Creating an instance of class Player
-    vector<string> players;
-    players.push_back("moliveira");
-    players.push_back("vsantos");
-    players.push_back("pdias");
+    //Creating an list of names
+    vector<string> player_names;
+    player_names.push_back("moliveira");
+    player_names.push_back("vsantos");
+    player_names.push_back("pdias");
 
-    rwsua2017_moliveira::Team team("green", players);
+    //Creating an instance of class Team
+    rws_moliveira::Team team("green", player_names);
     team.printTeamInfo();
 } 
     
