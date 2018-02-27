@@ -1,19 +1,19 @@
+# Introduction to cpp
 
+We will do a very brief introduction to cpp, with the goal of allowing you to understand the ROS code we will supply.
 
-This small introduction to c++ is based on the work of Jorge Almeida.
-Check his pdf for additional information.
-
-Some interesting links:
+However, a deep study of cpp is out of the scope of this workshop. You can check several cpp courses online, e.g.:
 
 [http://www.cplusplus.com/doc/tutorial/](http://www.cplusplus.com/doc/tutorial/)
-
 [https://class.coursera.org/cplusplus4c-002/lecture](https://class.coursera.org/cplusplus4c-002/lecture)
 
 We will use c++ functionalities to create code for our game. Later on we will plug in the ROS stuff to this code skeleton.
 
-first lets create a file:
+# Setup
 
-    cd ~/catkin_ws/src/rwsua2017/rwsua2017_moliveira/player_moliveira/src
+First lets create a file:
+
+    cd ~/catkin_ws/src/rws2018/rws2018_moliveira/player_moliveira/src
     touch player_moliveira_node.cpp
 
 and paste the following inside the file:
