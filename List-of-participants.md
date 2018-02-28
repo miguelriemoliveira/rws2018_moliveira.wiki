@@ -1,9 +1,10 @@
+My name and contact:
+Miguel Oliveira, mriem@ua.pt
 
 # List of confirmed participants
 
 Name  | email
 --------- | --------
-Miguel Oliveira | mriem@ua.pt
 Tiago Marques | marques.tiago@live.ua.pt
 Joana Mota  | joanacarvalhomota@live.ua.pt
 Nuno Silva | nuno.miguel.silva@live.ua.pt
