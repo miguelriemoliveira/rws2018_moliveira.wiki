@@ -1,3 +1,5 @@
+These prerequisites **should be completed before the start of the first session**. If you did not do this beforehand then you will probably not be able to keep up with the pace.
+
 # Create an account on github
 
 If you already have an account skip this step.
@@ -7,7 +9,7 @@ If you already have an account skip this step.
 # Install ROS 
 
 NOTE: you should do this before the start of the workshop, because it might take some time.
-Recommended versions: ROS Kinetic, Ubuntu 16.04.
+**Mandatory** versions: ROS Kinetic, Ubuntu 16.04.
 
 To install, follow [these](http://wiki.ros.org/kinetic/Installation/Ubuntu) instructions.
 
