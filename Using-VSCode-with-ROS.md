@@ -21,5 +21,11 @@ code tutorial
 
 To setup the environment, press `Crtl+Shift+P` and select `ROS: Update C++ Properties`
 
+[![Screenshot_20180228_231759.png](https://s17.postimg.org/nam8zhkzz/Screenshot_20180228_231759.png)](https://postimg.org/image/by9nhpcaz/)
+
 ## Voilá, its done :ok_hand:
+
+# Features with VS Code
+
+## Intellisense
 
