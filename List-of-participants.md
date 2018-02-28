@@ -1,4 +1,7 @@
-Miguel Oliveira mriem@ua.pt
 
+# List of participants
 
-Álvaro Martins Alvaro.martins@ua.pt
+Name  | Affiliation | email
+--------- | --------| --------
+Miguel Oliveira | DEM UA | mriem@ua.pt
+Álvaro Martins | DETI UA | Alvaro.martins@ua.pt
