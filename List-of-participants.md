@@ -17,12 +17,12 @@ Luís Sarmento | sarmento@live.ua.pt
 Ricardo Silva | ricardolfsilva@live.ua.pt
 Bruno Ramos | B.Ramos@live.ua.pt
 Tomás Osório | tomas.osorio@live.ua.pt
---------- | --------
 
 ## DETI UA
 
 Name  | email
 --------- | --------
 Álvaro Martins | Alvaro.martins@ua.pt
-Sofia Santos <m.sofia@live.ua.pt>
---------- | --------
+Sofia Santos | m.sofia@live.ua.pt
+Rúben Esteves | ruben.esteves@live.ua.pt
+João Rodrigues | gabriel.rodrigues@live.ua.pt
