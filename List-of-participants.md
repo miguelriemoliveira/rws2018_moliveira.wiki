@@ -3,6 +3,8 @@ Miguel Oliveira, mriem@ua.pt
 
 # List of confirmed participants
 
+## DEM UA
+
 Name  | email
 --------- | --------
 Tiago Marques | marques.tiago@live.ua.pt
@@ -15,4 +17,12 @@ Luís Sarmento | sarmento@live.ua.pt
 Ricardo Silva | ricardolfsilva@live.ua.pt
 Bruno Ramos | B.Ramos@live.ua.pt
 Tomás Osório | tomas.osorio@live.ua.pt
+--------- | --------
+
+## DETI UA
+
+Name  | email
+--------- | --------
 Álvaro Martins | Alvaro.martins@ua.pt
+Sofia Santos <m.sofia@live.ua.pt>
+--------- | --------
