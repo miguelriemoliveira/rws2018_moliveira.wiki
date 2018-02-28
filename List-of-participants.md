@@ -9,7 +9,6 @@ Name  | email
 --------- | --------
 Tiago Marques | marques.tiago@live.ua.pt
 Joana Mota  | joanacarvalhomota@live.ua.pt
-Nuno Silva | nuno.miguel.silva@live.ua.pt
 Bernardo Lourenço | bernardo.lourenco@live.ua.pt
 Filipe Costa | costa.filipe@live.ua.pt
 Pedro Nova | pedroboucanova@live.ua.pt
@@ -22,6 +21,7 @@ Tomás Osório | tomas.osorio@live.ua.pt
 
 Name  | email
 --------- | --------
+Nuno Silva | nuno.miguel.silva@live.ua.pt
 Álvaro Martins | Alvaro.martins@ua.pt
 Sofia Santos | m.sofia@live.ua.pt
 Rúben Esteves | ruben.esteves@live.ua.pt
