@@ -19,4 +19,7 @@ code tutorial
 
 ## Setup the environment
 
-To setup the environment, press `Crtl+Shift+P` 
+To setup the environment, press `Crtl+Shift+P` and select `ROS: Update C++ Properties`
+
+## Voilá, its done :ok_hand:
+
