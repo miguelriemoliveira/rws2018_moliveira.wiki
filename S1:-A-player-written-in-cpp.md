@@ -31,6 +31,8 @@ int main()
 
 Editing _CMakeLists.txt_, compiling with _catkin_make_ and executing with _rosrun_
 
+**NOTE**: you may configure [vscode](https://github.com/miguelriemoliveira/rws2018_moliveira/wiki/Using-VSCode-with-ROS) to compile and run ros projects. It is better than gedit (and much worse than vim).
+
 # Classes, constructor and public atributes
 
 Create a class _Player_, with a constructor which receives as argument an _std::string_.
