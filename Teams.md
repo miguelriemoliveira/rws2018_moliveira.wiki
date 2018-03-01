@@ -8,6 +8,7 @@ Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws20
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
+Tiago Marques https://github.com/TiagoSMarques/rws2018_tmarques
 
 # Team Blue
 
