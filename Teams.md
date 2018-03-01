@@ -12,6 +12,7 @@ Ricardo Silva | player_rsilva | https://github.com/ricardolfsilva/rws2018_rsilva
 Tiago Marques | player_tmarques | https://github.com/TiagoSMarques/rws2018_tmarques
 Pedro Bouca Nova | player_pboucanova | https://github.com/pedroboucanova/rws2018_pboucanova
 Filipe Costa | player_fcosta | https://github.com/FilipeOCosta/rws2018_filipecosta
+Tomas Osorio | player_tosorio | https://github.com/tomassosorio/rws2018_tosorio
 
 # Team Blue
 
