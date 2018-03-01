@@ -3,7 +3,7 @@
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2018_moliveira
-Luis Sarmento | player_lsarmento | https://github.com/lpes34/rws2018_sarmento
+Luis Sarmento | player_lsarmento | https://github.com/lpes34/rws2018_lsarmento.git
 Bernardo Lourenco | player_blourenco | https://github.com/bernardomig/rws2018_blourenco.git
 Joana Mota | player_jmota | https://github.com/JoanaMota/rws2018_jmota
 
