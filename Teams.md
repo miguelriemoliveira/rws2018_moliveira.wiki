@@ -6,7 +6,7 @@ Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws20
 Luis Sarmento | player_lsarmento | https://github.com/lpes34/rws2018_lsarmento.git
 Bernardo Lourenco | player_blourenco | https://github.com/bernardomig/rws2018_blourenco.git
 Joana Mota | player_jmota | https://github.com/JoanaMota/rws2018_jmota
-
+Bruno Ramos | player_bramos | https://github.com/sapofree/rws2018_BRamos.git
 # Team Green
 
 Name | Player name(*) | Github repository
