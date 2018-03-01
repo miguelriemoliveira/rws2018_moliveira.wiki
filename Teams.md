@@ -3,6 +3,7 @@
 Name | Player name(*) | Github repository
 -------- | ---------| --------
 Miguel Oliveira | player_moliveira | https://github.com/miguelriemoliveira/rws2018_moliveira
+Joana Mota | player_jmota | https://github.com/JoanaMota/rws2018_jmota
 
 # Team Green
 
