@@ -20,6 +20,7 @@ Name | Player name(*) | Github repository
 -------- | ---------| --------
 Álvaro Martins | player_amartins | https://github.com/arcmmartins/rws2018_amartins
 Ruben Esteves | player_resteves | https://github.com/RFRE/rws2018_resteves
+Nuno Silva | player_nsilva | https://github.com/nmssilva/rws2018_nsilva
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
 if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
