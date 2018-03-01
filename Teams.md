@@ -16,7 +16,7 @@ Pedro Bouca Nova | player_pboucanova | https://github.com/pedroboucanova/rws2018
 
 Name | Player name(*) | Github repository
 -------- | ---------| --------
-
+Álvaro Martins | player_amartins | https://github.com/arcmmartins/rws2018_amartins
 
 (*) Should abide to the ROS naming rules and the conventions defined for this game. Example, 
 if you are called **f**irstname **lastname**, your player name should be **player_flastname**. 
