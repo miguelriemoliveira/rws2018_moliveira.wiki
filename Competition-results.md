@@ -12,4 +12,4 @@ Game 4: | -2 | -9 | 4 | Blue
 Date 08/03/2018  | Red | Green | Blue | Winner 
 ------------- | ----| ---- | ---- | ----
 Game 1: | 9 | -7 | -7 | Red
-Aiding on referee: | x | x | x | Blue
+helping on referee: | x | x | x | Blue
