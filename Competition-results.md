@@ -9,8 +9,8 @@ Game 2: | 3 | -8 | -1 | Red
 Game 3: | 1 | 0 | -8 | Red
 Game 4: | -2 | -9 | 4 | Blue
 
-Date 08/03/2018  | Red | Green | Blue | Winner 
+Date 08/03/2018  | Red | Green | Blue | Winner | Best Hunter 
 ------------- | ----| ---- | ---- | ----
-Game 1: | 9 | -7 | -7 | Red
-helping on referee: | x | x | x | Blue
-helping on referee: | x | x | x | Red
+Game 1: | 9 | -7 | -7 | Red | x
+helping on referee: | x | x | x | Blue | x
+helping on referee: | x | x | x | Red  | x
