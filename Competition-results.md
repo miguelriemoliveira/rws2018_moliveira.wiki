@@ -8,3 +8,7 @@ Game 1: | 1 | -1 | -9 | Red
 Game 2: | 3 | -8 | -1 | Red
 Game 3: | 1 | 0 | -8 | Red
 Game 4: | -2 | -9 | 4 | Blue
+
+Date 08/03/2018  | Red | Green | Blue | Winner 
+------------- | ----| ---- | ---- | ----
+Game 1: | 9 | -7 | -7 | Red
