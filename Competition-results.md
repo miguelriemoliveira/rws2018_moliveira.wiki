@@ -14,4 +14,4 @@ Date 08/03/2018  | Red | Green | Blue | Winner | Best Hunter
 Game 1: | 9 | -7 | -7 | Red | x
 helping on referee: | x | x | x | Blue | x
 helping on referee: | x | x | x | Red  | x
-Game 2: | 1 | 6 | -10 | Green  | rsilva
+Game 2: | 1 | 6 | -10 | Green  | rsilva -> cheated -7 points
