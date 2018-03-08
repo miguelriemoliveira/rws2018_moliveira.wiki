@@ -15,3 +15,5 @@ Game 1: | 9 | -7 | -7 | Red | x
 helping on referee: | x | x | x | Blue | x
 helping on referee: | x | x | x | Red  | x
 Game 2(invalid): | 1 | 6 | -10 | Green  | rsilva -> cheated -5 points
+Game 3: | -6 | 1 | -3 |  Green | x 
+Game 4: | 7 | 3 | -12 | Red  | rsilva 
